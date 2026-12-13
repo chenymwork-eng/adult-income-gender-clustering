@@ -1,9 +1,15 @@
-# Beyond Averages: Socio-Economic Profiles
+# Adult Income — Gender-Stratified K-Means and GMM Clustering
 **Original research figures · Python · K-Means · GMM · Data reasoning**
 
 What population structure is hidden by overall averages? This project compares K-Means and Gaussian Mixture Models on male and female subsets of **48,842 Adult Income records**. Income is excluded from clustering and used afterwards to interpret the groups.
 
 The figures below are extracted directly from the final analysis report. They are the original report outputs, not recreated illustrations. Report and notebook exports are separate artifacts; this page presents the report's figures and results.
+
+## Repository contents
+
+- [Notebook PDF](adult_income_gender_clustering_notebook.pdf): submitted code export for inspection.
+- [`figures/`](figures/): original report plots and profile tables.
+- This repository does not currently include an executable `.ipynb` or `.py` file. The PDF and figures document existing work; they are not a rerun package.
 
 ## 1. Make model differences visible
 ![Figure 6: PCA comparison of K-Means and GMM across male and female subsets](figures/fig06-pca-comparison.jpg)
