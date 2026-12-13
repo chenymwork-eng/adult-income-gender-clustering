@@ -9,7 +9,8 @@ The figures below are extracted directly from the final analysis report. They ar
 
 - [Notebook PDF](adult_income_gender_clustering_notebook.pdf): submitted code export for inspection.
 - [`figures/`](figures/): original report plots and profile tables.
-- This repository does not currently include an executable `.ipynb` or `.py` file. The PDF and figures document existing work; they are not a rerun package.
+- [`adult_income_clustering.ipynb`](adult_income_clustering.ipynb): original Python notebook source, with code and parameters preserved.
+- [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md): dataset setup, dependencies and execution status.
 
 ## 1. Make model differences visible
 ![Figure 6: PCA comparison of K-Means and GMM across male and female subsets](figures/fig06-pca-comparison.jpg)
